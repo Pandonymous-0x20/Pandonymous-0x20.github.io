@@ -5,6 +5,7 @@
         <title>Pandonymous/Ced</title>
         <meta name="keywords" content="pandonymous, Pandonymous, full, screen, mario, javascript, html5, gaming, online, online game, fun, distraction" />
         <meta name="description" content="My website" />
+        <meta name="theme-color" content="#000000" />
 
         <!-- build:css index.min.css -->
         <link href="index.css" rel="stylesheet" />
@@ -14,19 +15,22 @@
     </head>
 
     <body>
-        <header>
-            <img src="Theme/Mario.gif" alt="Pandonymous" />
-            <div id="header-right">
-                <a class="hoverable" target="_blank" href="https://twitter.com/_pandonymous_">
-                    <img id="twitter" src="Theme/Twitter.png" alt="Twitter" />
+        <header class="site-header">
+            <a class="brand" href="./">
+                <img src="Theme/Mario.gif" alt="" width="26" height="32" />
+                <span>Pandonymous</span>
+            </a>
+            <nav class="social-links" aria-label="Social links">
+                <a target="_blank" rel="noopener" href="https://twitter.com/_pandonymous_" aria-label="Twitter">
+                    <img src="Theme/Twitter.png" alt="" width="24" height="24" />
                 </a>
-                <a class="hoverable" target="_blank" href="https://github.com/Pandonymous-0x20">
-                    <img id="github" src="Theme/Github.png" alt="Github" />
+                <a target="_blank" rel="noopener" href="https://github.com/Pandonymous-0x20" aria-label="GitHub">
+                    <img src="Theme/Github.png" alt="" width="24" height="24" />
                 </a>
-                <a class="hoverable" target="_blank" href="https://www.youtube.com/watch?v=W-S0PjKwvuU">
-                    <img id="facebook" src="Theme/Facebook.png" alt="Facebook" />
+                <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=W-S0PjKwvuU" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="M4.5 4.5h15A3.5 3.5 0 0 1 23 8v8a3.5 3.5 0 0 1-3.5 3.5h-15A3.5 3.5 0 0 1 1 16V8a3.5 3.5 0 0 1 3.5-3.5zM9.75 8.25v7.5l6.5-3.75z"/></svg>
                 </a>
-            </div>
+            </nav>
         </header>
 
         <section id="game">
@@ -37,25 +41,34 @@
              <!-- FSM.UserWrapper will fill out this section... -->
         </section>
 
-        <section id="explanation" class="section-text">
-            This is Pandonymous/Ced's website.
-            You can play a game here. It includes the original 32 levels, a random map generator, a <!-- social --> level editor, and over a dozen custom mods.
-        </section>
+        <main class="site-content">
+            <section id="explanation" class="intro">
+                <h1>This is Pandonymous/Ced's website.</h1>
+                <p>You can play a game here. It includes the original 32 levels, a random map generator, a level editor, and over a dozen custom mods.</p>
+            </section>
 
-        <section id="social" class="section-text">
-        </section>
+            <section id="links" class="cards" aria-label="More from me">
+                <a class="card" href="wreck/Wreck_1080p.mp4">
+                    <span class="card-media">
+                        <img src="wreck/poster.jpg" alt="" width="960" height="540" />
+                        <span class="card-play" aria-hidden="true"></span>
+                    </span>
+                    <span class="card-title">Good video</span>
+                    <span class="card-action">Click here to watch</span>
+                </a>
+                <a class="card" href="https://pandonymous.neocities.org/">
+                    <span class="card-media card-media-site" aria-hidden="true">
+                        <img src="Theme/Mario.gif" alt="" width="104" height="128" />
+                    </span>
+                    <span class="card-title">My other website</span>
+                    <span class="card-action">pandonymous.neocities.org</span>
+                </a>
+            </section>
+        </main>
 
-        <section id="credits" class="section-text">
-            good video if you click <a href="wreck/Wreck_1080p.mp4">here</a>
-        </section>
-
-        <section id="credits" class="section-text">
-            my other <a href="https://pandonymous.neocities.org/">website</a>
-        </section>
-        
-        <section id="legal" class="section-text">
-            <small><em>Mario, Super Mario Brothers, and all associated games and media are property of Nintendo and/or Nintendo of America Inc., and are protected by United States and international copyright, trademark and other intellectual property laws.</em></small>
-        </section>
+        <footer id="legal" class="site-footer">
+            Mario, Super Mario Brothers, and all associated games and media are property of Nintendo and/or Nintendo of America Inc., and are protected by United States and international copyright, trademark and other intellectual property laws.
+        </footer>
 
         <!-- build:js FullScreenMario.min.js -->
         <script src="GameStartr/EightBittr/EightBittr.js"></script>
